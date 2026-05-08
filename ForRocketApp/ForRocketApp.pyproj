@@ -1,0 +1,81 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>6ede98c7-68a1-4769-80f1-80255417feba</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>ForRocketGUI.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>ForRocketApp</Name>
+    <RootNamespace>ForRocketApp</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="ForRocketGUI.py" />
+    <Compile Include="make_wind.py" />
+    <Compile Include="RunForRocket.py" />
+    <Compile Include="Simulator\coordinate.py" />
+    <Compile Include="Simulator\dynamics.py" />
+    <Compile Include="Simulator\environment.py" />
+    <Compile Include="Simulator\aerodynamics_heating.py" />
+    <Compile Include="Simulator\telemetry.py" />
+    <Compile Include="Simulator\launcher_dynamics.py" />
+    <Compile Include="Simulator\parachute_dynamics.py" />
+    <Compile Include="Simulator\result_plot.py" />
+    <Compile Include="Simulator\rocket_param.py" />
+    <Compile Include="Simulator\solver.py" />
+    <Compile Include="Simulator\__init__.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Simulator\" />
+    <Folder Include="Simulator\__pycache__\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Simulator\__pycache__\coordinate.cpython-312.pyc" />
+    <Content Include="Simulator\__pycache__\coordinate.cpython-313.pyc" />
+    <Content Include="Simulator\__pycache__\coordinate.cpython-37.pyc" />
+    <Content Include="Simulator\__pycache__\dynamics.cpython-312.pyc" />
+    <Content Include="Simulator\__pycache__\dynamics.cpython-313.pyc" />
+    <Content Include="Simulator\__pycache__\dynamics.cpython-37.pyc" />
+    <Content Include="Simulator\__pycache__\environment.cpython-312.pyc" />
+    <Content Include="Simulator\__pycache__\environment.cpython-313.pyc" />
+    <Content Include="Simulator\__pycache__\environment.cpython-37.pyc" />
+    <Content Include="Simulator\__pycache__\launcher_dynamics.cpython-312.pyc" />
+    <Content Include="Simulator\__pycache__\launcher_dynamics.cpython-313.pyc" />
+    <Content Include="Simulator\__pycache__\launcher_dynamics.cpython-37.pyc" />
+    <Content Include="Simulator\__pycache__\parachute_dynamics.cpython-312.pyc" />
+    <Content Include="Simulator\__pycache__\parachute_dynamics.cpython-313.pyc" />
+    <Content Include="Simulator\__pycache__\parachute_dynamics.cpython-37.pyc" />
+    <Content Include="Simulator\__pycache__\result_plot.cpython-312.pyc" />
+    <Content Include="Simulator\__pycache__\result_plot.cpython-313.pyc" />
+    <Content Include="Simulator\__pycache__\result_plot.cpython-37.pyc" />
+    <Content Include="Simulator\__pycache__\rocket_param.cpython-312.pyc" />
+    <Content Include="Simulator\__pycache__\rocket_param.cpython-313.pyc" />
+    <Content Include="Simulator\__pycache__\rocket_param.cpython-37.pyc" />
+    <Content Include="Simulator\__pycache__\solver.cpython-312.pyc" />
+    <Content Include="Simulator\__pycache__\solver.cpython-313.pyc" />
+    <Content Include="Simulator\__pycache__\solver.cpython-37.pyc" />
+    <Content Include="Simulator\__pycache__\__init__.cpython-312.pyc" />
+    <Content Include="Simulator\__pycache__\__init__.cpython-313.pyc" />
+    <Content Include="Simulator\__pycache__\__init__.cpython-37.pyc" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>
